@@ -100,8 +100,6 @@ src="https://raw.githubusercontent.com/mowbwy/general-site/761e98cd94f281e5fd745
         <NavButton to="/search" label="Search" />
         <NavButton to="/hero" label="Hero" />
         <NavButton to="/projects" label="Projects" />
-        <NavButton to="/login" label="Login" />
-        <NavButton to="/gsearch" label="Google Search" />
       </div>
 
       <footer
