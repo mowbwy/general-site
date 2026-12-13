@@ -14,7 +14,7 @@ export default function About() {
 
       <div className="about-content">
         <img
-          src="https://github.com/mowbwy/general-site/blob/409803e3bc52fbf17e24581feed155bc38e8d8ec/profile.jpg?raw=true"
+          src="https://github.com/mowbwy/general-site/blob/4932c1b9d406306f5062d50864532e6fdeef7807/IDcard.jpg?raw=true"
           alt="Profile"
           className="profile-pic"
         />
