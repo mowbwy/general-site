@@ -18,8 +18,6 @@ const router = createBrowserRouter([
   { path: "/hero", element: <Hero /> },
   { path: "/search", element: <Search /> },
   { path: "/projects", element: <Projects /> },
-  { path: "/gsearch", element: <GSearch /> },
-  { path: "/login", element: <Login /> },
   { path: "*", element: <App /> },
 ], {
   basename: "/general-site",
